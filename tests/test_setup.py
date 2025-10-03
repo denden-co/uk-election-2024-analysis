@@ -71,10 +71,7 @@ def test_expensive_operation():
 
 
 # Example test that requires specific environment
-@pytest.mark.skipif(
-    not pytest.config.getoption("--run-integration"),
-    reason="Integration tests not requested"
-)
+@pytest.mark.integration
 def test_integration_example():
     """Example integration test."""
     assert True

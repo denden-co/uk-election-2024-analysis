@@ -15,7 +15,8 @@ sys.path.insert(0, str(project_root))
 @pytest.fixture(scope="session")
 def project_root_path() -> Path:
     """Return the project root directory path."""
-    return Path(__file__).parent
+    # Go up from tests directory to project root
+    return Path(__file__).parent.parent
 
 
 @pytest.fixture(scope="session")
