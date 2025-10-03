@@ -1,0 +1,125 @@
+# Development & Testing Requirements
+# Install with: pip install -r requirements-dev.txt
+
+# First install production requirements
+-r requirements.txt
+
+# ============================================================================
+# TESTING
+# ============================================================================
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-xdist==3.5.0  # Parallel testing
+pytest-timeout==2.2.0
+faker==20.1.0  # Generate fake data for tests
+factory-boy==3.3.0  # Test fixtures
+freezegun==1.4.0  # Mock datetime
+
+# Coverage reporting
+coverage[toml]==7.3.3
+
+# ============================================================================
+# CODE QUALITY & LINTING
+# ============================================================================
+# Code formatting
+black==23.11.0
+isort==5.12.0
+
+# Linting
+flake8==6.1.0
+flake8-docstrings==1.7.0
+flake8-bugbear==23.12.2
+flake8-comprehensions==3.14.0
+flake8-simplify==0.21.0
+pylint==3.0.3
+
+# Type checking
+mypy==1.7.1
+types-requests==2.31.0.10
+types-redis==4.6.0.11
+types-PyYAML==6.0.12.12
+
+# Security
+bandit==1.7.5  # Security linter
+safety==2.3.5  # Dependency vulnerability scanner
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+sphinx-autodoc-typehints==1.25.2
+mkdocs==1.5.3
+mkdocs-material==9.5.3
+pdoc3==0.10.0
+
+# ============================================================================
+# PRE-COMMIT HOOKS
+# ============================================================================
+pre-commit==3.6.0
+
+# ============================================================================
+# DEBUGGING & PROFILING
+# ============================================================================
+ipython==8.18.1
+ipdb==0.13.13
+line-profiler==4.1.1
+memory-profiler==0.61.0
+py-spy==0.3.14
+
+# ============================================================================
+# JUPYTER NOTEBOOKS (For research/analysis)
+# ============================================================================
+jupyter==1.0.0
+jupyterlab==4.0.9
+notebook==7.0.6
+ipywidgets==8.1.1
+
+# ============================================================================
+# API DEVELOPMENT & TESTING
+# ============================================================================
+httpie==3.2.2  # HTTP client
+locust==2.19.1  # Load testing
+
+# ============================================================================
+# DATABASE TOOLS
+# ============================================================================
+alembic==1.12.1  # Database migrations
+sqlalchemy-stubs==0.4  # Type stubs
+
+# ============================================================================
+# UTILITIES
+# ============================================================================
+watchdog==3.0.0  # File system monitoring
+python-dotenv==1.0.0
+rich==13.7.0  # Beautiful terminal output
+typer==0.9.0  # CLI framework
+
+# ============================================================================
+# CONTAINER & DEPLOYMENT
+# ============================================================================
+docker==6.1.3
+docker-compose==1.29.2
+
+# ============================================================================
+# NOTES
+# ============================================================================
+# Install all development dependencies:
+#   pip install -r requirements-dev.txt
+#
+# Run tests:
+#   pytest
+#
+# Check code quality:
+#   black --check src/
+#   flake8 src/
+#   mypy src/
+#
+# Run security scans:
+#   bandit -r src/
+#   safety check
+#
+# Generate documentation:
+#   mkdocs build

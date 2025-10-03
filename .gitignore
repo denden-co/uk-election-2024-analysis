@@ -1,0 +1,204 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.history/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Data Files (Large Files)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Model Files (Use Git LFS if needed)
+*.model
+*.pkl
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+models/
+checkpoints/
+*.joblib
+
+# Results & Outputs
+results/
+outputs/
+logs/
+*.log
+*.out
+
+# Images & Media (if large)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.mp4
+*.avi
+visualizations/
+plots/
+figures/
+
+# Documentation builds
+docs/_build/
+docs/_static/
+docs/_templates/
+site/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Secrets and Keys
+secrets/
+*.pem
+*.key
+*.secret
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Node modules (if any frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Deployment
+.netlify/
+.vercel/
+
+# Cache
+.cache/
+*.cache
+
+# Profiling
+*.prof
+*.lprof
+
+# Project Specific
+campaigniq_backup_*.db
+*_backup_*.db
+UK_Election_100K_Expanded*.csv
+enhanced_models/
+ultimate_phd_model/
+phd_results/
+ground_truth_analysis/
+anova_results/
+anova_thesis_results/
+Sentiment_Analysis_Results/
+__pycache__/
+
+# Keep structure files but ignore contents
+!data/.gitkeep
+!models/.gitkeep
+!results/.gitkeep
+!logs/.gitkeep
